@@ -163,16 +163,6 @@
     "expires": "20/12/2026 15:20",
     "discord": "1576940711952130106"
   },
-  "gl0riana3lizabeth": {
-    "expires": "14/12/2026 14:14",
-    "expiresTs": 1797257666487,
-    "discord": "1304913133734723635"
-  },
-  "ninoezekielgael": {
-    "expires": "14/12/2026 14:58",
-    "expiresTs": 1797260293145,
-    "discord": "951742923702161458"
-  },
   "kawasakiisrealpro": {
     "expires": "14/12/2026 16:59",
     "expiresTs": 1797267581374,
@@ -212,5 +202,10 @@
     "expires": "14/12/2026 21:23",
     "expiresTs": 1797283409348,
     "discord": "1574403213619241142"
+  },
+  "kolperiki0": {
+    "expires": "14/12/2026 23:02",
+    "expiresTs": 1797289337717,
+    "discord": "1582043007790612564"
   }
 }
